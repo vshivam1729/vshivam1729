@@ -80,12 +80,19 @@ Next.js • FastAPI • Python • LibreOffice • Vercel • Render
 * Fully mobile-friendly workflow
 * Print-ready document output
 
-### 📈 Early Impact (V1 Launch)
+### 📈 Real-World Impact (Live Production Data)
 
-* 164+ unique users within 48 hours
-* 365+ page views in the first 2 days
-* Validated a real-world problem faced by engineering students
-* Built and maintained independently
+*Data collected since June 30, 2026 — still counting • Built and maintained independently*
+
+| Metric | Production Value |
+| :--- | :--- |
+| **Documents Processed** | **4,587+** |
+| **Pages Processed** | **32,299+** |
+| **Unique Visitors** | **3.34K+** |
+| **Total Visits / Page Views** | **4.42K+** visits • **6.24K+** page views |
+| **Avg. Visit Duration** | **2m 32s** |
+| **Mobile Usage** | **60%** (**2.02K+** mobile visitors) |
+| **Organic Discovery** | **257+** Google (top rank for *"LabDoc AI"*) • **80+** LinkedIn |
 
 🌐 **Live Website**
 
